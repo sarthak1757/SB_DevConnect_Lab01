@@ -25,7 +25,7 @@ public class PatchDeveloperRequestDTO {
     @Pattern(regexp = "^\\+?[0-9]{10,15}$", message = "Phone number must be 10 to 15 digits, optionally starting with +")
     private String phoneNumber;
 
-    @Size(max = 2000, message = "Bio must not exceed 2000 characters")
+    @Size(max = 255, message = "Bio must not exceed 255 characters")
     private String bio;
 
     @Size(max = 100, message = "City must not exceed 100 characters")

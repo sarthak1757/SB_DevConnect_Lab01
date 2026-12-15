@@ -28,7 +28,7 @@ public class CreateDeveloperRequestDTO {
     private String phoneNumber;
 
     @NotBlank(message = "Bio is required and must not be blank")
-    @Size(max = 2000, message = "Bio must not exceed 2000 characters")
+    @Size(max = 255, message = "Bio must not exceed 255 characters")
     private String bio;
 
     @Size(max = 100, message = "City must not exceed 100 characters")

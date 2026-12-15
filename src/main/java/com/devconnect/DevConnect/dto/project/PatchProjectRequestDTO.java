@@ -14,7 +14,7 @@ public class PatchProjectRequestDTO {
     @Size(min = 3, max = 150, message = "Title must be between 3 and 150 characters")
     private String title;
 
-    @Size(max = 5000, message = "Description must not exceed 5000 characters")
+    @Size(max = 255, message = "Description must not exceed 255 characters")
     private String description;
 
     private ProjectStatus status;

@@ -92,7 +92,7 @@ Developers and projects refer to skills **by ID**, so skills have to exist first
 | `name` | required, 2–100 chars | required | optional | ✓ |
 | `email` | required, valid email, unique | required, unique | optional, unique | ✓ |
 | `phoneNumber` | required, 10–15 digits (optional leading +), unique | required, unique | optional, unique | ✓ |
-| `bio` | required, ≤ 2000 chars | required | optional | ✓ |
+| `bio` | required, ≤ 255 chars | required | optional | ✓ |
 | `city` | optional | optional (omitted → cleared) | optional | ✓ |
 | `yearsOfExperience` | required, 0–60 | required | optional | ✓ |
 | `gitHubUrl` | optional GitHub **username**, unique | optional (omitted → cleared) | optional | `githubUrl` |
@@ -107,7 +107,7 @@ The developer response has no project list, so the JSON can't recurse. A develop
 |---|---|---|---|---|
 | `id` | server-generated | from the path | from the path | ✓ |
 | `title` | required, 3–150 chars | required | optional | ✓ |
-| `description` | required, ≤ 5000 chars | required | optional | ✓ |
+| `description` | required, ≤ 255 chars | required | optional | ✓ |
 | `status` | optional, defaults to `OPEN` | required | optional | ✓ (`OPEN`, `IN_PROGRESS`, `COMPLETED`, `CANCELLED`) |
 | `ownerId` | required, existing developer | can't be changed | can't be changed | `owner`: `{ id, name }` |
 | `skillIds` | optional | optional (omitted → no skills) | optional, replaces the list | `skills`: sorted list of names |
