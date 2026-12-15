@@ -148,29 +148,19 @@ public class Developer {
         return skills;
     }
 
-    // Is this method safe?
+    // Replaces the whole skill list (used by create, PUT and PATCH).
     public void setSkills(List<Skill> skills) {
-        if (this.skills == null) {
-            this.skills = new ArrayList<>();
+        this.skills = new ArrayList<>();
+        if (skills != null) {
+            this.skills.addAll(skills);
         }
-
-        this.skills.addAll(skills);
-
     }
 
     public void addSkill(Skill skill) {
-        if (skills == null) {
-            skills = new ArrayList<>();
+        if (this.skills == null) {
+            this.skills = new ArrayList<>();
         }
         this.skills.add(skill);
-    }
-
-    public void addSkills(List<Skill> skills) {
-        if (skills == null) {
-            this.skills = skills;
-        } else {
-            this.skills.addAll(skills);
-        }
     }
 
     public String getLinkedInURL() {
