@@ -1,4 +1,4 @@
-# DevConnect – Lab 01 (Group B)
+# DevConnect – Lab 01
 
 Spring Boot course, SST Batch 2029, Term 6 – **Group B**
 Starter: `github.com/ayushsharmasst/DevConnectGroupB`
